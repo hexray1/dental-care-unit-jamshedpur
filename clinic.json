@@ -1,0 +1,208 @@
+{
+ "whatsapp": null,
+ "email": null,
+ "consult_fee": "₹300",
+ "maps_embed": null,
+ "site_url": "https://dental-care-unit-jamshedpur.vercel.app",
+ "five_star_count": null,
+ "reviews": [],
+ "facilities": [],
+ "slug": "dental-care-unit-jamshedpur",
+ "name": "Dental Care Unit",
+ "short_name": "Dental Care Unit",
+ "brand_mark": "D",
+ "tagline": "Dental Clinic · Adityapur, Jamshedpur",
+ "city": "Jamshedpur",
+ "area": "Adityapur",
+ "state": "Jharkhand",
+ "pincode": "831013",
+ "address": "1st Floor, RK Tower, Opposite Radio Station, Adityapur, Jamshedpur, Jharkhand 831013",
+ "landmark": "Opposite Radio Station, Adityapur Kandra Road",
+ "phone_display": "099391 08610",
+ "phone_tel": "+919939108610",
+ "rating": 4.9,
+ "review_count": 1023,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Dental+Care+Unit+Adityapur+Jamshedpur",
+ "hours": [
+  {
+   "days": "Monday – Sunday",
+   "time": "11:00 AM – 1:30 PM, 5:30 – 7:30 PM"
+  }
+ ],
+ "hours_summary": "Daily 11 AM–1:30 PM & 5:30–7:30 PM",
+ "open_hours": {
+  "0": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ],
+  "1": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ],
+  "2": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ],
+  "3": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ],
+  "4": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ],
+  "5": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ],
+  "6": [
+   [
+    11,
+    13.5
+   ],
+   [
+    17.5,
+    19.5
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Arunika Jha",
+  "role": "Dental Surgeon",
+  "qualifications": "BDS",
+  "bio": [
+   "Dr. Arunika Jha practises at Dental Care Unit, Adityapur, with 18 years of experience listed on public doctor directories.",
+   "She completed her BDS from Modern Dental College & Research Centre, Indore in 2008, as listed on her public profile."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "General Dentistry",
+   "Dental Surgery"
+  ]
+ },
+ "languages": [],
+ "services_listed": [
+  "root-canal"
+ ],
+ "accent": {
+  "accent": "#0e7c5b",
+  "accent_d": "#0a5f45",
+  "accent_soft": "#e0f2ea",
+  "ink": "#07231a",
+  "ink_2": "#0e3529",
+  "glow": "rgba(14,124,91,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "3845548.jpg",
+  "doctor": "4269370.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "3845548.jpg",
+   "4269370.jpg",
+   "6627574.jpg",
+   "6502306.jpg",
+   "3845763.jpg",
+   "4269692.jpg",
+   "3881313.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Careful, experienced dentistry in *Adityapur*",
+   "opposite the Radio Station"
+  ],
+  "hero_sub": "Dental Care Unit at RK Tower brings 18 years of Dr. Arunika Jha's clinical experience to Adityapur — measured diagnosis, gentle hands and honest guidance at every visit.",
+  "why_intro": "Why Adityapur patients trust Dental Care Unit",
+  "why_points": [
+   [
+    "18 years of experience",
+    "Dr. Arunika Jha's experience is listed across Practo and public doctor directories."
+   ],
+   [
+    "Easy landmark location",
+    "First floor, RK Tower, directly opposite the Radio Station on Adityapur Kandra Road."
+   ],
+   [
+    "Open every day",
+    "Morning and evening sessions seven days a week, Sunday included."
+   ],
+   [
+    "Transparent consult fee",
+    "Consultation listed at ₹300 on public doctor profiles — confirm on call before visiting."
+   ]
+  ],
+  "about_intro": "A neighbourhood dental clinic Adityapur has relied on for years.",
+  "about_paras": [
+   "Dental Care Unit is located on the first floor of RK Tower, opposite the Radio Station in Adityapur, Jamshedpur — a landmark every local patient knows.",
+   "With a 4.9 rating across 1,023 Justdial ratings, the clinic is known for properly planned treatments, including root canal care patients specifically praise in reviews."
+  ],
+  "doctor_intro": "Dr. Arunika Jha combines 18 years of practice with a calm, explanatory chairside manner.",
+  "journey_intro": "From your first visit at RK Tower to a comfortable, confident smile.",
+  "reviews_intro": "Rated 4.9 across 1,023 Justdial ratings.",
+  "location_note": "Opposite Radio Station, Adityapur — look for RK Tower on the Kandra Road side.",
+  "footer_about": "Dental Care Unit, Adityapur, Jamshedpur — dentistry by Dr. Arunika Jha, BDS.",
+  "cta_title": "Tooth pain or a pending root canal?",
+  "cta_sub": "Call 099391 08610 to book your visit at Dental Care Unit, Adityapur.",
+  "seo_title": "Dental Care Unit Adityapur Jamshedpur | Dr. Arunika Jha BDS",
+  "seo_desc": "Dental Care Unit, 1st Floor RK Tower, opposite Radio Station, Adityapur, Jamshedpur. Dr. Arunika Jha BDS, 18 years experience, 4.9 rated. Call 099391 08610."
+ },
+ "faqs": [
+  [
+   "Where is Dental Care Unit located?",
+   "1st Floor, RK Tower, opposite Radio Station, Adityapur, Jamshedpur 831013."
+  ],
+  [
+   "What are the clinic timings?",
+   "Open daily 11:00 AM–1:30 PM and 5:30–7:30 PM, including Sunday."
+  ],
+  [
+   "Who is the doctor?",
+   "Dr. Arunika Jha, BDS (Modern Dental College & Research Centre, Indore, 2008), with 18 years of listed experience."
+  ],
+  [
+   "What is the consultation fee?",
+   "Public doctor profiles list ₹300. Please confirm on call at 099391 08610."
+  ],
+  [
+   "How do I book?",
+   "Call 099391 08610 to confirm your appointment time before visiting."
+  ]
+ ]
+}
